@@ -1,0 +1,1 @@
+(C) Synapticloop MIT License
